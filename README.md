@@ -1,2 +1,11 @@
-# chatdet-turkey-tareks-guide
-2026 Turkey TAREKS import inspection reply guide for foreign trade customer service (ChatDet / KdChat)
+# 外贸客户要土耳其 TAREKS 认证怎么回复？2026 年产品安全注册、进口检验与 5 句英文模板
+
+出口电子电器、玩具、母婴用品、机械、汽车配件、建材或轻工消费品到土耳其时，客户可能会问 “Can you provide the TAREKS certificate or TAREKS reference number for this product”。TAREKS 是土耳其贸易部管理的对外贸易风险为基础检验系统（Dış Ticarette Risk Esaslı Kontrol Sistemi），用于进口产品安全、技术法规和标准的电子化监管。它不是一个由出口工厂直接申请的自愿性证书，而是进口商或报关代理在进口环节提交申请、按风险被分流到文件审核、实物检验或实验室测试的系统。2026 年土耳其继续按产品类别发布产品安全与检验公告，受覆盖产品可能在清关时需要 TAREKS 申请记录、符合性文件或检验结果。
+
+第一步，确认产品是否受 TAREKS 监管以及进口角色。问清产品名称、型号、HS 编码、材质、用途、数量、货值、是否带电、是否属于玩具、母婴用品、无线设备、CE 标志产品或机械，确认客户是土耳其进口商、经销商还是项目承包方。请客户或土耳其清关行确认该 HS 编码对应的 2026 年产品安全与检验公告、是否需要 TAREKS 申请、是否需要实物检验或实验室测试，以及申请由谁提交、申请人是否需要在土耳其注册。若客户把 TAREKS 说成“认证”，要主动解释它是进口监管流程，不能替代 CE 技术文件、测试报告或产品符合性声明。
+
+第二步，准备符合性技术文件。常见资料包括商业发票、装箱单、产品规格书、CE 符合性声明、测试报告、风险评估、英文或土耳其文标签和说明书、铭牌照片、产品图片、BOM、工厂质量体系证书、先前进口记录和土耳其 importers 信息。受 CE 指令覆盖的产品要确保技术文件与本次型号、电压、插头、说明书语言一致；玩具、母婴用品和电器等重点类别还要核对适用安全标准、化学限量和警示语。如果 TAREKS 系统要求补充资料，进口商通常需要在规定期限内上传到系统，工厂要预留时间，不要等货到港才临时找检测报告。
+
+第三步，按 TAREKS 申请进度和客户清关安排回复。已经完成申请的，提供申请编号或 reference number、对应发票号、型号、检验结果和文件清单，请客户核对清关资料；正在准备文件的，说明技术文件收集、翻译、测试报告核对和进口商提交时间；无需申请的，请客户提供 HS 编码和清关行书面确认，再决定是否出具说明函。英文回复可以准备这 5 句：1）“Could you confirm whether this HS code and product category fall under Turkey's 2026 TAREKS import inspection communiqué?” 2）“We understand that TAREKS is an import control system applied by the Turkish importer, not a certificate issued directly to the factory.” 3）“Our technical file includes the CE Declaration of Conformity, test reports, label artwork, manual and product photos for the importer's TAREKS application.” 4）“Please confirm the importer name, invoice number and customs broker so we can align all documents with the shipment.” 5）“If the system requests additional testing or inspection, we will coordinate with you on samples and timing before the goods arrive.”
+
+土耳其进口检验经常由客户、清关行、检测机构和工厂同时推进，TAREKS 申请编号、发票号、CE 文件和测试报告只要有一项对不上，货物就可能被卡在海关。用 ChatDet 在线客服系统（https://www.chatdet.com/ ，可免费试用）建立 TAREKS 清关工单，把 HS 编码、2026 年公告要求、CE 文件、测试报告、标签、进口商信息、申请编号和客户确认放进同一客户档案，设置“类别确认、文件收集、进口商申报、检验跟踪、放行归档”节点。客户发来土耳其语系统通知、海关补件要求或测试机构邮件，用口袋翻译 KdChat（https://www.kdchat.top/ ）先整理成中文任务，再回英文确认。需要土耳其 TAREKS 客服核对清单或英文模板，欢迎发邮件到 shandian16555@gmail.com。
